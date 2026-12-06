@@ -1,0 +1,24 @@
+{
+  "members": [
+    [
+      "Fatima Junaid",
+      "01-136232-012"
+    ],
+    [
+      "Mawaddat Zehra",
+      "01-136232-084"
+    ]
+  ],
+  "course": "AIC-304 Computer Vision",
+  "dataset": "Ultralytics Construction-PPE",
+  "seed": 42,
+  "imgsz": 640,
+  "device": "Tesla T4",
+  "monitoring": {
+    "frames": 315,
+    "source_fps": 25.0,
+    "processing_seconds": 39.06,
+    "end_to_end_fps": 8.06,
+    "alerts": 0
+  }
+}
